@@ -1,0 +1,28 @@
+[
+    {
+        "nama" : "Habib rachman arya winata",
+        "tempat_lahir" : "bandung",
+        "tanggal_lahir" : "2007-06-04",
+        "uang" : "true",
+        "alamat" : {
+            "jalan" : "Kopo sayati Gg umroh rt5 rw7",
+            "desa" : "sayati",
+            "kecamatan" : "margahayu"
+        },
+        "hobi" : [
+            "Menggambar",
+            "Musik",
+            "Lari",
+            "Olahraga"   
+        ],
+        "kontak" : {
+            "email" : "habibmarhas9@gmail.com",
+            "whatsapp" : "089506373325",
+            "github" : "HABIBB647",
+            "instagram" : "byibbwinata"
+            
+        } 
+        
+        
+     }
+]
