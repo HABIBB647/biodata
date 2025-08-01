@@ -1,0 +1,113 @@
+[
+    {
+        "hero" : "Khufra",
+        "role" : "tank",
+        "lane" : "roam",
+        "counters" : [
+            "Valentina",
+            "Yin",
+            "Alucard",
+            "Dyrot",
+            "Freya"
+        ],
+        "rate hero" : {
+            "winrate" : "51,77%",
+            "pick rate" : "0,34%",
+            "ban rate" : "2,13%"
+        },
+        "skils" : {
+            "skils1" : "Tyranst Revenge",
+            "skils2" : "Bouncing Ball",
+            "skils3" : "Tyranst Rage"
+        }
+    },
+    {
+        "hero" : "Tigreal",
+        "role" : "tank",
+        "lane" : "roam",
+        "counters" : [
+            "Sun",
+            "Layla",
+            "Zilong",
+            "Franco",
+            "Estes"
+        ],
+        "rate hero2" : {
+            "winrate" : "46,38%",
+            "pick rate" : "1,64%",
+            "ban rate" : "5,33%"
+        }, 
+        "skils" : {
+            "skils1" : "Atack Wave",
+            "skils2" : "Scared Hammer",
+            "skils3" : "Implosion"
+        }
+    },
+    {
+         
+        "hero" : "Badang",
+        "role" : "tank",
+        "lane" : "roam",
+        "counters" : [
+            "Fanny",
+            "Yve",
+            "Aldous",
+            "Sun",
+            "Silvana"
+        ],
+        "rate hero3" : {
+            "winrate" : "50,30%",
+            "pick rate" : "1,27%",
+            "ban rate" : "4,59%"
+        },
+        "skils3" : {
+            "Skils1" : "Fist wind",
+            "Skils2" : "Fist break",
+            "Skils3" : "Fist crack"
+        }
+    },
+    {
+        "hero" : "Minotours",
+        "role" : "tank/suport",
+        "lane" : "roam",
+        "counters" : [
+            "Lolita",
+            "Odete",
+            "Jhonson",
+            "Khufra",
+            "Masha"
+        ],
+        "rate hero" : {
+            "winrate" : "54,16%",
+            "pickrate" : "0,33%",
+            "ban rate" : "0,59%"
+        },
+        "skils" : {
+            "Skils1" : "Despair stomp",
+            "Skils2" : "Motivation roar",
+            "Skils3" : "Minoun fury"
+        }
+    },
+    {
+        "hero" : "Gatotkaca",
+        "role" : "tank",
+        "lane" : "roam",
+        "counters" : [
+            "Layla",
+            "Zilong",
+            "Hanabi",
+            "Miya",
+            "Odete"
+        ],
+        "rate hero" : {
+            "winrate" : "50,83%",
+            "pickrate" : "1,81%",
+            "ban rate" : "2,76%"
+        },
+        "skils" : {
+            "Skils1" : "Blast iron fist",
+            "Skils2" : "Unbrekable",
+            "Skils3" : "Avatar of the"
+        }
+    }
+]
